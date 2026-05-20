@@ -11,7 +11,7 @@
 ## About Me
 
 **Currently Working On**  
-Spring related stuffs. [ mainly backend ]
+Anything and everything that is out there which can make my life easier
 
 **Currently Learning**  
 Flutter, Gradle development and data structures.
