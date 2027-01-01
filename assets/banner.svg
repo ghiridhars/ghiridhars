@@ -476,26 +476,90 @@
   </g>
   <text x="59" y="167" fill="#ffffff" fill-opacity="0.82" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="16.5" font-weight="700" letter-spacing="4.6">ENGINEER | PERUSER</text>
 
-  <!-- Kinetic Sisyphus Emblem: visibly pushes & rolls boulder up the slope and back -->
+  <!-- Kinetic Sisyphus Emblem: Summit Push -> Cliff Drop -> [ GS ] Monogram Reveal -> Reset -->
   <g transform="translate(938, 94) scale(1.85)" fill="none">
-    <polygon points="8,35 90,8 90,35" fill="#ffffff" fill-opacity="0.14" />
-    <line x1="8" y1="35" x2="90" y2="8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
-    <line x1="4" y1="35" x2="108" y2="35" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
-    <line x1="90" y1="8" x2="90" y2="35" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.4" />
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0; 40 -13.17; 40 -13.17; 0 0" keyTimes="0; 0.68; 0.74; 1" calcMode="spline" keySplines="0.4 0 0.2 1; 0 0 1 1; 0.55 0 0.75 0.9" dur="6.8s" repeatCount="indefinite" />
-      <circle cx="21" cy="18" r="3.2" fill="#ffffff" />
-      <path d="M22 21 L27 27" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
-      <path d="M22 27 L16 33.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
-      <path d="M22 27 L24 31 L28 31.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
-      <path d="M23.5 22 L31 18.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    <!-- Layer A: Slope, Sisyphus Pusher, and Falling Boulder -->
+    <g opacity="1">
+      <animate attributeName="opacity" values="1; 1; 0; 0; 1" keyTimes="0; 0.65; 0.70; 0.94; 1" dur="9.0s" repeatCount="indefinite" />
+      <polygon points="8,35 90,8 90,35" fill="#ffffff" fill-opacity="0.14" />
+      <line x1="8" y1="35" x2="90" y2="8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+      <line x1="4" y1="35" x2="108" y2="35" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+      <line x1="90" y1="8" x2="90" y2="35" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.4" />
+
+      <!-- Sisyphus Pusher: climbs to summit peak and watches boulder drop -->
       <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0; 50 -16.46; 50 -16.46; 0 0; 0 0" keyTimes="0; 0.50; 0.72; 0.80; 1" calcMode="spline" keySplines="0.35 0 0.2 1; 0 0 1 1; 0 0 1 1; 0 0 1 1" dur="9.0s" repeatCount="indefinite" />
+        <circle cx="21" cy="18" r="3.2" fill="#ffffff" />
+        <path d="M22 21 L27 27" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M22 27 L16 33.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M22 27 L24 31 L28 31.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+        <path d="M23.5 22 L31 18.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+      </g>
+
+      <!-- Boulder: rolls up with Sisyphus, tips over dashed cliff, and plummets down -->
+      <g opacity="1">
+        <animate attributeName="opacity" values="1; 1; 0; 0; 1; 1" keyTimes="0; 0.59; 0.65; 0.90; 0.94; 1" dur="9.0s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0 0; 50 -16.46; 57.5 -15.0; 61.5 17.5; 0 0; 0 0" keyTimes="0; 0.50; 0.55; 0.65; 0.80; 1" calcMode="spline" keySplines="0.35 0 0.2 1; 0.4 0 0.6 1; 0.55 0.06 0.68 0.19; 0 0 1 1; 0 0 1 1" dur="9.0s" repeatCount="indefinite" />
         <circle cx="37.5" cy="18" r="7" fill="#ffffff" />
         <g>
-          <animateTransform attributeName="transform" type="rotate" values="0 37.5 18; 330 37.5 18; 330 37.5 18; 0 37.5 18" keyTimes="0; 0.68; 0.74; 1" calcMode="spline" keySplines="0.4 0 0.2 1; 0 0 1 1; 0.55 0 0.75 0.9" dur="6.8s" repeatCount="indefinite" />
+          <animateTransform attributeName="transform" type="rotate" values="0 37.5 18; 410 37.5 18; 470 37.5 18; 680 37.5 18; 0 37.5 18; 0 37.5 18" keyTimes="0; 0.50; 0.55; 0.65; 0.80; 1" dur="9.0s" repeatCount="indefinite" />
           <circle cx="37.5" cy="18" r="4.8" stroke="#090c11" stroke-width="1" stroke-dasharray="3 2" fill="none" opacity="0.75" />
           <line x1="33" y1="18" x2="42" y2="18" stroke="#090c11" stroke-width="1" opacity="0.65" />
         </g>
+      </g>
+    </g>
+
+    <!-- Layer B: Revealed [ GS ] Brutalist Monogram Badge -->
+    <g opacity="0">
+      <animate attributeName="opacity" values="0; 0; 1; 1; 0; 0" keyTimes="0; 0.67; 0.72; 0.90; 0.95; 1" dur="9.0s" repeatCount="indefinite" />
+      <rect x="24" y="6" width="66" height="30" fill="#06080d" fill-opacity="0.82" stroke="#ffffff" stroke-opacity="0.34" stroke-width="0.7" />
+      <g stroke="#ffffff" stroke-width="2" stroke-linecap="square" fill="none">
+        <path d="M 35 12 L 30 12 L 30 30 L 35 30" />
+        <path d="M 79 12 L 84 12 L 84 30 L 79 30" />
+      </g>
+      <!-- Pure vector dot-matrix G and S (zero external font dependencies) -->
+      <g fill="#ffffff">
+        <!-- G (x=43.0, y=12.9, pitch=2.1, dot=1.55) -->
+        <rect x="45.1" y="12.9" width="1.55" height="1.55" rx="0.25" />
+        <rect x="47.2" y="12.9" width="1.55" height="1.55" rx="0.25" />
+        <rect x="49.3" y="12.9" width="1.55" height="1.55" rx="0.25" />
+        <rect x="51.4" y="12.9" width="1.55" height="1.55" rx="0.25" />
+        <rect x="43.0" y="15.0" width="1.55" height="1.55" rx="0.25" />
+        <rect x="53.5" y="15.0" width="1.55" height="1.55" rx="0.25" />
+        <rect x="43.0" y="17.1" width="1.55" height="1.55" rx="0.25" />
+        <rect x="43.0" y="19.2" width="1.55" height="1.55" rx="0.25" />
+        <rect x="43.0" y="21.3" width="1.55" height="1.55" rx="0.25" />
+        <rect x="49.3" y="21.3" width="1.55" height="1.55" rx="0.25" />
+        <rect x="51.4" y="21.3" width="1.55" height="1.55" rx="0.25" />
+        <rect x="53.5" y="21.3" width="1.55" height="1.55" rx="0.25" />
+        <rect x="43.0" y="23.4" width="1.55" height="1.55" rx="0.25" />
+        <rect x="53.5" y="23.4" width="1.55" height="1.55" rx="0.25" />
+        <rect x="43.0" y="25.5" width="1.55" height="1.55" rx="0.25" />
+        <rect x="53.5" y="25.5" width="1.55" height="1.55" rx="0.25" />
+        <rect x="45.1" y="27.6" width="1.55" height="1.55" rx="0.25" />
+        <rect x="47.2" y="27.6" width="1.55" height="1.55" rx="0.25" />
+        <rect x="49.3" y="27.6" width="1.55" height="1.55" rx="0.25" />
+        <rect x="51.4" y="27.6" width="1.55" height="1.55" rx="0.25" />
+        <!-- S (x=59.0, y=12.9, pitch=2.1, dot=1.55) -->
+        <rect x="61.1" y="12.9" width="1.55" height="1.55" rx="0.25" />
+        <rect x="63.2" y="12.9" width="1.55" height="1.55" rx="0.25" />
+        <rect x="65.3" y="12.9" width="1.55" height="1.55" rx="0.25" />
+        <rect x="67.4" y="12.9" width="1.55" height="1.55" rx="0.25" />
+        <rect x="59.0" y="15.0" width="1.55" height="1.55" rx="0.25" />
+        <rect x="69.5" y="15.0" width="1.55" height="1.55" rx="0.25" />
+        <rect x="59.0" y="17.1" width="1.55" height="1.55" rx="0.25" />
+        <rect x="61.1" y="19.2" width="1.55" height="1.55" rx="0.25" />
+        <rect x="63.2" y="19.2" width="1.55" height="1.55" rx="0.25" />
+        <rect x="65.3" y="19.2" width="1.55" height="1.55" rx="0.25" />
+        <rect x="67.4" y="19.2" width="1.55" height="1.55" rx="0.25" />
+        <rect x="69.5" y="21.3" width="1.55" height="1.55" rx="0.25" />
+        <rect x="69.5" y="23.4" width="1.55" height="1.55" rx="0.25" />
+        <rect x="59.0" y="25.5" width="1.55" height="1.55" rx="0.25" />
+        <rect x="69.5" y="25.5" width="1.55" height="1.55" rx="0.25" />
+        <rect x="61.1" y="27.6" width="1.55" height="1.55" rx="0.25" />
+        <rect x="63.2" y="27.6" width="1.55" height="1.55" rx="0.25" />
+        <rect x="65.3" y="27.6" width="1.55" height="1.55" rx="0.25" />
+        <rect x="67.4" y="27.6" width="1.55" height="1.55" rx="0.25" />
       </g>
     </g>
   </g>
