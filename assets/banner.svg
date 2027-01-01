@@ -1,0 +1,431 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Ghiridhar S — Engineer | Peruser">
+  <defs>
+    <radialGradient id="cosmosVignette" cx="50%" cy="50%" rx="56%" ry="62%">
+      <stop offset="0%" stop-color="#04060a" stop-opacity="0.82" />
+      <stop offset="68%" stop-color="#04060a" stop-opacity="0.36" />
+      <stop offset="100%" stop-color="#04060a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="meteorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.92" />
+    </linearGradient>
+    <clipPath id="cosmosClip">
+      <rect x="0" y="0" width="1200" height="260" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .layer-far {
+      animation: driftFar 34s ease-in-out infinite alternate;
+    }
+    .layer-mid {
+      animation: driftMid 26s ease-in-out infinite alternate;
+    }
+    .constellations {
+      animation: pulseConstellation 9s ease-in-out infinite alternate;
+    }
+    .tw-a {
+      animation: twinkleSoft 4.6s ease-in-out infinite alternate;
+    }
+    .tw-b {
+      animation: twinkleSoft 6.2s ease-in-out 1.4s infinite alternate;
+    }
+    .tw-c {
+      animation: twinkleSoft 7.8s ease-in-out 2.8s infinite alternate;
+    }
+    .meteor-streak {
+      opacity: 0;
+      animation: meteorPass 11s linear infinite;
+    }
+    .sisyphus-climber {
+      animation: sisyphusPush 8s ease-in-out infinite alternate;
+    }
+
+    @keyframes driftFar {
+      from { transform: translate3d(0px, 0px, 0); }
+      to { transform: translate3d(-14px, -3px, 0); }
+    }
+    @keyframes driftMid {
+      from { transform: translate3d(0px, 0px, 0); }
+      to { transform: translate3d(-26px, -5px, 0); }
+    }
+    @keyframes twinkleSoft {
+      from { opacity: 0.42; }
+      to { opacity: 1; }
+    }
+    @keyframes pulseConstellation {
+      from { opacity: 0.16; }
+      to { opacity: 0.36; }
+    }
+    @keyframes meteorPass {
+      0% { opacity: 0; transform: translate3d(0px, 0px, 0); }
+      85% { opacity: 0; transform: translate3d(0px, 0px, 0); }
+      87.5% { opacity: 0.88; transform: translate3d(48px, 22px, 0); }
+      94.5% { opacity: 0; transform: translate3d(310px, 142px, 0); }
+      100% { opacity: 0; transform: translate3d(310px, 142px, 0); }
+    }
+    @keyframes sisyphusPush {
+      from { transform: translate3d(0px, 0px, 0); }
+      to { transform: translate3d(6.6px, -2.2px, 0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .layer-far,
+      .layer-mid,
+      .constellations,
+      .tw-a,
+      .tw-b,
+      .tw-c,
+      .meteor-streak,
+      .sisyphus-climber {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- Permanent dark cosmos base (#0d1117 blends seamlessly into GitHub Dark Mode, stays dark everywhere) -->
+  <rect x="0" y="0" width="1200" height="260" rx="6" fill="#0d1117" />
+  <rect x="0" y="0" width="1200" height="260" rx="6" fill="url(#cosmosVignette)" />
+
+  <!-- Animated outer-space scene -->
+  <g clip-path="url(#cosmosClip)">
+    <!-- Far starfield -->
+    <g class="layer-far" fill="#ffffff">
+      <circle class="tw-a" cx="818.1" cy="206.9" r="1.12" opacity="0.45" />
+      <circle class="tw-c" cx="306.3" cy="62.4" r="0.83" opacity="0.39" />
+      <circle class="tw-a" cx="47" cy="52.7" r="0.97" opacity="0.29" />
+      <circle class="tw-b" cx="992.6" cy="177.5" r="1.12" opacity="0.31" />
+      <circle class="tw-c" cx="211.5" cy="191.3" r="0.92" opacity="0.47" />
+      <circle class="tw-a" cx="840.5" cy="209.3" r="0.78" opacity="0.39" />
+      <circle class="tw-b" cx="586.3" cy="230.9" r="0.97" opacity="0.33" />
+      <circle class="tw-c" cx="926.8" cy="20.2" r="1.18" opacity="0.3" />
+      <circle class="tw-b" cx="702.5" cy="45.8" r="1.03" opacity="0.39" />
+      <circle class="tw-c" cx="513.6" cy="66.9" r="1.07" opacity="0.37" />
+      <circle class="tw-a" cx="668.5" cy="172" r="1.17" opacity="0.41" />
+      <circle class="tw-b" cx="1175.5" cy="237" r="1.03" opacity="0.27" />
+      <circle class="tw-c" cx="565" cy="42.1" r="0.8" opacity="0.22" />
+      <circle class="tw-c" cx="872.3" cy="23.4" r="0.97" opacity="0.47" />
+      <circle class="tw-a" cx="1011" cy="51.1" r="1.01" opacity="0.2" />
+      <circle class="tw-b" cx="326.5" cy="60.3" r="0.86" opacity="0.26" />
+      <circle class="tw-c" cx="116.4" cy="221.1" r="0.98" opacity="0.32" />
+      <circle class="tw-a" cx="1062.8" cy="201.8" r="0.91" opacity="0.41" />
+      <circle class="tw-b" cx="965.9" cy="55.9" r="1.05" opacity="0.25" />
+      <circle class="tw-c" cx="558.5" cy="101.5" r="0.93" opacity="0.26" />
+      <circle class="tw-a" cx="1114.7" cy="181.5" r="1" opacity="0.41" />
+      <circle class="tw-b" cx="127.7" cy="23.8" r="1.13" opacity="0.43" />
+      <circle class="tw-c" cx="269" cy="30.5" r="0.95" opacity="0.26" />
+      <circle class="tw-a" cx="503.9" cy="44" r="1.13" opacity="0.28" />
+      <circle class="tw-b" cx="739.6" cy="96.3" r="0.76" opacity="0.3" />
+      <circle class="tw-c" cx="890.9" cy="131.5" r="0.98" opacity="0.28" />
+      <circle class="tw-a" cx="58.8" cy="55.7" r="1.14" opacity="0.31" />
+      <circle class="tw-b" cx="843.5" cy="219.3" r="0.76" opacity="0.27" />
+      <circle class="tw-c" cx="560.9" cy="102.8" r="1.06" opacity="0.35" />
+      <circle class="tw-a" cx="1150.3" cy="193.4" r="0.92" opacity="0.29" />
+      <circle class="tw-a" cx="184.5" cy="46.7" r="0.96" opacity="0.42" />
+      <circle class="tw-b" cx="489.8" cy="23.4" r="0.88" opacity="0.29" />
+      <circle class="tw-a" cx="719.5" cy="106.6" r="1.09" opacity="0.28" />
+      <circle class="tw-b" cx="56.2" cy="23.6" r="0.87" opacity="0.43" />
+      <circle class="tw-b" cx="469.5" cy="239.8" r="1.08" opacity="0.24" />
+      <circle class="tw-c" cx="611" cy="79.2" r="1.03" opacity="0.25" />
+      <circle class="tw-a" cx="624.8" cy="85.6" r="0.99" opacity="0.23" />
+      <circle class="tw-b" cx="540.5" cy="143.1" r="1.16" opacity="0.43" />
+      <circle class="tw-c" cx="259" cy="49.1" r="1.1" opacity="0.44" />
+      <circle class="tw-b" cx="637.3" cy="109.6" r="0.85" opacity="0.45" />
+    </g>
+
+    <!-- Mid starfield -->
+    <g class="layer-mid" fill="#ffffff">
+      <circle class="tw-c" cx="396.2" cy="226.3" r="1.31" opacity="0.47" />
+      <circle class="tw-a" cx="1060.5" cy="42.6" r="1.78" opacity="0.66" />
+      <circle class="tw-c" cx="975.8" cy="223.4" r="1.57" opacity="0.66" />
+      <circle class="tw-a" cx="733.3" cy="209.2" r="1.36" opacity="0.71" />
+      <circle class="tw-b" cx="572.3" cy="122.9" r="1.41" opacity="0.69" />
+      <circle class="tw-c" cx="100.6" cy="227.9" r="1.81" opacity="0.69" />
+      <circle class="tw-a" cx="1045.6" cy="233.4" r="1.58" opacity="0.47" />
+      <circle class="tw-b" cx="1143.8" cy="89.1" r="1.27" opacity="0.51" />
+      <circle class="tw-c" cx="401.7" cy="39.7" r="1.31" opacity="0.65" />
+      <circle class="tw-a" cx="528.3" cy="216.3" r="1.52" opacity="0.53" />
+      <circle class="tw-b" cx="769.3" cy="201.1" r="1.36" opacity="0.68" />
+      <circle class="tw-b" cx="962.1" cy="80.7" r="1.8" opacity="0.41" />
+      <circle class="tw-a" cx="860" cy="145.5" r="1.4" opacity="0.61" />
+      <circle class="tw-b" cx="870.7" cy="45.7" r="1.84" opacity="0.68" />
+      <circle class="tw-c" cx="855.3" cy="25.9" r="1.7" opacity="0.59" />
+      <circle class="tw-a" cx="1116.2" cy="58.4" r="1.64" opacity="0.7" />
+      <circle class="tw-b" cx="722.8" cy="44.3" r="1.75" opacity="0.38" />
+      <circle class="tw-a" cx="1152.2" cy="174.1" r="1.5" opacity="0.63" />
+      <circle class="tw-a" cx="994.7" cy="213.3" r="1.63" opacity="0.54" />
+      <circle class="tw-a" cx="520.3" cy="112.2" r="1.56" opacity="0.41" />
+      <circle class="tw-b" cx="203.4" cy="53" r="1.42" opacity="0.61" />
+    </g>
+
+    <!-- Constellation vectors -->
+    <g class="constellations" stroke="#ffffff" stroke-width="0.9" stroke-linecap="round">
+      <line x1="542" y1="74" x2="616" y2="48" />
+      <line x1="616" y1="48" x2="692" y2="82" />
+      <line x1="692" y1="82" x2="762" y2="54" />
+      <line x1="616" y1="48" x2="650" y2="130" />
+      <line x1="586" y1="202" x2="670" y2="174" />
+      <line x1="670" y1="174" x2="752" y2="204" />
+      <line x1="752" y1="204" x2="844" y2="166" />
+    </g>
+
+    <!-- Near anchor stars & 4-point diffraction spikes -->
+    <g class="layer-near">
+      <g class="tw-a">
+        <circle cx="616" cy="48" r="6.7" fill="#ffffff" opacity="0.18" />
+        <circle cx="616" cy="48" r="2.3" fill="#ffffff" opacity="0.94" />
+        <path d="M 606.3 48 L 625.7 48 M 616 38.3 L 616 57.7" stroke="#ffffff" stroke-width="0.9" opacity="0.72" />
+      </g>
+      <g class="tw-b">
+        <circle cx="762" cy="54" r="6.1" fill="#ffffff" opacity="0.18" />
+        <circle cx="762" cy="54" r="2.1" fill="#ffffff" opacity="0.94" />
+        <path d="M 753.2 54 L 770.8 54 M 762 45.2 L 762 62.8" stroke="#ffffff" stroke-width="0.9" opacity="0.72" />
+      </g>
+      <g class="tw-a">
+        <circle cx="844" cy="166" r="6.7" fill="#ffffff" opacity="0.18" />
+        <circle cx="844" cy="166" r="2.3" fill="#ffffff" opacity="0.94" />
+        <path d="M 834.3 166 L 853.7 166 M 844 156.3 L 844 175.7" stroke="#ffffff" stroke-width="0.9" opacity="0.72" />
+      </g>
+      <g class="tw-b">
+        <circle cx="492" cy="42" r="5.8" fill="#ffffff" opacity="0.18" />
+        <circle cx="492" cy="42" r="2" fill="#ffffff" opacity="0.94" />
+        <path d="M 483.6 42 L 500.4 42 M 492 33.6 L 492 50.4" stroke="#ffffff" stroke-width="0.9" opacity="0.72" />
+      </g>
+      <g class="tw-a">
+        <circle cx="1096" cy="48" r="5.8" fill="#ffffff" opacity="0.18" />
+        <circle cx="1096" cy="48" r="2" fill="#ffffff" opacity="0.94" />
+        <path d="M 1087.6 48 L 1104.4 48 M 1096 39.6 L 1096 56.4" stroke="#ffffff" stroke-width="0.9" opacity="0.72" />
+      </g>
+      <g class="tw-b">
+        <circle cx="542" cy="74" r="5.2" fill="#ffffff" opacity="0.18" />
+        <circle cx="542" cy="74" r="1.8" fill="#ffffff" opacity="0.94" />
+      </g>
+      <g class="tw-a">
+        <circle cx="692" cy="82" r="5.5" fill="#ffffff" opacity="0.18" />
+        <circle cx="692" cy="82" r="1.9" fill="#ffffff" opacity="0.94" />
+      </g>
+      <g class="tw-b">
+        <circle cx="650" cy="130" r="4.9" fill="#ffffff" opacity="0.18" />
+        <circle cx="650" cy="130" r="1.7" fill="#ffffff" opacity="0.94" />
+      </g>
+      <g class="tw-a">
+        <circle cx="586" cy="202" r="5.2" fill="#ffffff" opacity="0.18" />
+        <circle cx="586" cy="202" r="1.8" fill="#ffffff" opacity="0.94" />
+      </g>
+      <g class="tw-b">
+        <circle cx="670" cy="174" r="5.5" fill="#ffffff" opacity="0.18" />
+        <circle cx="670" cy="174" r="1.9" fill="#ffffff" opacity="0.94" />
+      </g>
+      <g class="tw-a">
+        <circle cx="752" cy="204" r="4.9" fill="#ffffff" opacity="0.18" />
+        <circle cx="752" cy="204" r="1.7" fill="#ffffff" opacity="0.94" />
+      </g>
+      <g class="tw-b">
+        <circle cx="896" cy="86" r="5.2" fill="#ffffff" opacity="0.18" />
+        <circle cx="896" cy="86" r="1.8" fill="#ffffff" opacity="0.94" />
+      </g>
+    </g>
+
+    <!-- Astrometry coordinate HUD tags (ported from space-background.js) -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9" letter-spacing="0.6">
+      <g opacity="0.58">
+        <rect x="676" y="92" width="232" height="16" fill="#06080d" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.34" stroke-width="0.75" />
+        <text x="683" y="103" fill="#ffffff">RA 05h 34m · DEC +22° 00' · MAG +1.9</text>
+      </g>
+      <g opacity="0.52">
+        <rect x="614" y="213" width="232" height="16" fill="#06080d" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.30" stroke-width="0.75" />
+        <text x="621" y="224" fill="#ffffff">RA 18h 36m · DEC +38° 47' · MAG +2.3</text>
+      </g>
+    </g>
+
+    <!-- Quiet occasional meteor streak -->
+    <g class="meteor-streak">
+      <line x1="435" y1="16" x2="542" y2="65" stroke="url(#meteorGrad)" stroke-width="1.5" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <!-- Subtle corner reticle ticks (no heavy box-inside-a-box border) -->
+  <g stroke="#ffffff" stroke-width="1.2" opacity="0.36" fill="none" stroke-linecap="square">
+    <path d="M 16 28 L 16 16 L 28 16" />
+    <path d="M 1172 16 L 1184 16 L 1184 28" />
+    <path d="M 16 232 L 16 244 L 28 244" />
+    <path d="M 1172 244 L 1184 244 L 1184 232" />
+  </g>
+
+  <!-- Micro top-left astrometry field label -->
+  <text x="38" y="34" fill="#ffffff" fill-opacity="0.36" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="9.5" letter-spacing="1.6">[ ASTROMETRY // FIELD 04 ]</text>
+
+  <!-- Foreground Identity: pure vector dot-matrix "Ghiridhar S" -->
+  <g fill="#ffffff">
+    <rect x="64.2" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="70.4" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="76.6" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="82.8" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="58.0" y="90.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="89.0" y="90.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="58.0" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="58.0" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="58.0" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="76.6" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="82.8" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="89.0" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="58.0" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="89.0" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="58.0" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="89.0" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="64.2" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="70.4" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="76.6" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="82.8" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="104.8" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="104.8" y="90.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="104.8" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="117.2" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="123.4" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="129.6" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="104.8" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="111.0" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="135.8" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="104.8" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="135.8" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="104.8" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="135.8" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="104.8" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="135.8" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="104.8" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="135.8" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="164.0" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="157.8" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="164.0" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="164.0" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="164.0" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="164.0" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="164.0" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="157.8" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="164.0" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="170.2" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="186.0" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="198.4" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="204.6" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="186.0" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="192.2" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="210.8" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="186.0" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="186.0" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="186.0" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="186.0" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="239.0" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="232.8" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="239.0" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="239.0" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="239.0" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="239.0" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="239.0" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="232.8" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="239.0" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="245.2" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="292.0" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="292.0" y="90.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="267.2" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="273.4" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="279.6" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="292.0" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="261.0" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="285.8" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="292.0" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="261.0" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="292.0" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="261.0" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="292.0" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="261.0" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="285.8" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="292.0" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="267.2" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="273.4" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="279.6" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="292.0" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="307.9" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="307.9" y="90.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="307.9" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="320.3" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="326.5" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="332.7" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="307.9" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="314.1" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="338.9" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="307.9" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="338.9" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="307.9" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="338.9" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="307.9" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="338.9" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="307.9" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="338.9" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="360.9" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="367.1" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="373.3" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="379.5" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="385.7" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="360.9" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="367.1" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="373.3" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="379.5" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="385.7" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="354.7" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="385.7" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="354.7" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="379.5" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="385.7" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="360.9" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="367.1" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="373.3" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="385.7" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="401.5" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="413.9" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="420.1" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="401.5" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="407.7" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="426.3" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="401.5" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="401.5" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="401.5" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="401.5" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="482.7" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="488.9" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="495.1" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="501.3" y="84.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="476.5" y="90.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="507.5" y="90.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="476.5" y="96.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="482.7" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="488.9" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="495.1" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="501.3" y="102.6" width="4.6" height="4.6" rx="0.75" />
+      <rect x="507.5" y="108.8" width="4.6" height="4.6" rx="0.75" />
+      <rect x="507.5" y="115.0" width="4.6" height="4.6" rx="0.75" />
+      <rect x="476.5" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="507.5" y="121.2" width="4.6" height="4.6" rx="0.75" />
+      <rect x="482.7" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="488.9" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="495.1" y="127.4" width="4.6" height="4.6" rx="0.75" />
+      <rect x="501.3" y="127.4" width="4.6" height="4.6" rx="0.75" />
+  </g>
+  <text x="59" y="167" fill="#ffffff" fill-opacity="0.80" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="16.5" font-weight="700" letter-spacing="4.6">ENGINEER | PERUSER</text>
+
+  <!-- Subtle Kinetic Sisyphus Emblem -->
+  <g transform="translate(938, 94) scale(1.85)" fill="none">
+    <polygon points="8,35 90,8 90,35" fill="#ffffff" fill-opacity="0.14" />
+    <line x1="8" y1="35" x2="90" y2="8" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    <line x1="4" y1="35" x2="108" y2="35" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+    <line x1="90" y1="8" x2="90" y2="35" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="2 2" opacity="0.4" />
+    <g class="sisyphus-climber">
+      <circle cx="21" cy="18" r="3.2" fill="#ffffff" />
+      <path d="M22 21 L27 27" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M22 27 L16 33.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M22 27 L24 31 L28 31.5" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+      <path d="M23.5 22 L31 18.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" />
+      <circle cx="37.5" cy="18" r="7" fill="#ffffff" />
+      <circle cx="37.5" cy="18" r="4.8" stroke="#090c11" stroke-width="1" stroke-dasharray="3 2" fill="none" opacity="0.72" />
+      <line x1="33" y1="18" x2="42" y2="18" stroke="#090c11" stroke-width="1" opacity="0.62" />
+    </g>
+  </g>
+</svg>

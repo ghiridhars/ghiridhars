@@ -1,8 +1,6 @@
 <a href="https://ghiridhars.github.io/portfolio-ghiridhar/?utm_source=github&utm_medium=profile">
-  <img src="assets/banner.png" alt="Ghiridhar S — Engineer | Peruser" width="100%">
+  <img src="assets/banner.svg" alt="Ghiridhar S — Engineer | Peruser" width="100%">
 </a>
-
-<br>
 
 Building software, tinkering with personal tools, and mostly trying to keep things simple.
 
